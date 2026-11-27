@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Manyashree M. K. Portfolio</title>
+  <meta name="description" content="Portfolio of Manyashree M. K., AI/ML engineering student in Bengaluru working on computer vision, NLP, RAG and multi-agent systems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Syne:wght@700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="hud" aria-hidden="true"><b id="hud-fps">--</b> fps · 21 landmarks · three.js</div>
+
+  <header class="top">
+    <a class="brand" href="#top" aria-label="Manyashree M. K., back to top">M.K.</a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#research">Research</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" id="top">
+      <p class="eyebrow">AI / ML engineering student · Bengaluru</p>
+      <h1><span>Manyashree</span><span class="accent">M. K.</span></h1>
+      <p class="lead">I build and deploy practical machine learning applications across computer vision, NLP, RAG and multi-agent workflows.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See projects</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+      <p class="hand-note">The hand behind this page is the 21-landmark model that drives Neon Slice, drawn live in Three.js. Move your cursor to turn it, scroll to send it across the page.</p>
+    </section>
+
+    <section id="about">
+      <div class="section-head">
+        <p class="eyebrow">About</p>
+        <h2>Third year, shipping models</h2>
+      </div>
+      <div class="about-grid">
+        <p class="prose">I'm a third-year B.E. student in Artificial Intelligence &amp; Machine Learning, focused on building and deploying practical ML applications. I'm hands-on with Python, scikit-learn, NumPy, Pandas, PyTorch and OpenCV, across computer vision, NLP and data analysis, and I serve models through Streamlit and FastAPI apps. I also work with RAG and multi-agent workflows using LangChain and LangGraph.</p>
+        <div class="panel edu">
+          <p class="label">Education</p>
+          <h3>B.E. in Artificial Intelligence &amp; Machine Learning</h3>
+          <p class="muted">T John Institute of Technology, Bengaluru, Karnataka</p>
+          <dl class="facts">
+            <div><dt>Year</dt><dd>Third</dd></div>
+            <div><dt>Expected</dt><dd>2028</dd></div>
+            <div><dt>CGPA</dt><dd>8.3 / 10</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-head">
+        <p class="eyebrow">Selected projects</p>
+        <h2>Things I've built and put online</h2>
+      </div>
+      <div class="project-grid">
+        <article class="panel tilt project featured" data-tilt>
+          <h3>Neon Slice</h3>
+          <p class="kind">Real-time hand gesture recognition game</p>
+          <p>A webcam arcade game controlled by hand gestures. MediaPipe tracks 21 hand landmarks in real time and OpenCV processes the camera input, mapping movements to in-game actions.</p>
+          <ul class="metrics" aria-label="Performance">
+            <li><b>21</b> landmarks</li>
+            <li><b>~30</b> FPS</li>
+            <li><b>&lt;50 ms</b> latency</li>
+          </ul>
+          <div class="foot">
+            <ul class="chips"><li>Python</li><li>OpenCV</li><li>MediaPipe</li><li>Computer Vision</li></ul>
+            <a class="link" href="https://neon-gesture-play.vercel.app" target="_blank" rel="noopener">Live demo ↗</a>
+          </div>
+        </article>
+
+        <!-- Add your Live Demo and GitHub URLs for this card if you want links on it. -->
+        <article class="panel tilt project" data-tilt>
+          <h3>House Price Prediction</h3>
+          <p class="kind">Machine learning model</p>
+          <p>A regression model that predicts house prices from property features, deployed as an interactive Streamlit app where users enter inputs and get predictions.</p>
+          <div class="foot">
+            <ul class="chips"><li>Python</li><li>Linear Regression</li><li>Streamlit</li></ul>
+          </div>
+        </article>
+
+        <article class="panel tilt project" data-tilt>
+          <h3>CampusMind AI</h3>
+          <p class="kind">Institutional knowledge assistant</p>
+          <p>Answers questions from institutional policy documents with retrieval-augmented generation. Shows supporting source snippets and citations, plus an evidence panel with retrieval similarity and grounding indicators.</p>
+          <div class="foot">
+            <ul class="chips"><li>Python</li><li>FastAPI</li><li>RAG</li><li>Embeddings</li><li>Document Retrieval</li><li>Render</li></ul>
+            <a class="link" href="https://campusmind-frontend.onrender.com" target="_blank" rel="noopener">Live demo ↗</a>
+          </div>
+        </article>
+
+        <article class="panel tilt project" data-tilt>
+          <h3>ResearchCrew</h3>
+          <p class="kind">Multi-agent research assistant</p>
+          <p>Searches the web and coordinates specialized AI tasks through a LangGraph workflow, then consolidates the findings into a structured response.</p>
+          <div class="foot">
+            <ul class="chips"><li>Python</li><li>LangGraph</li><li>LangChain</li><li>Groq</li><li>Tavily</li><li>FastAPI</li></ul>
+            <a class="link" href="https://researchcrew-1.onrender.com" target="_blank" rel="noopener">Live demo ↗</a>
+          </div>
+        </article>
+
+        <article class="panel tilt project" data-tilt>
+          <h3>ParkShare AI</h3>
+          <p class="kind">Smart parking web app</p>
+          <p>An interactive 3D parking lot view with slot availability and dynamic pricing across Bengaluru locations.</p>
+          <div class="foot">
+            <ul class="chips"><li>JavaScript</li><li>Three.js</li><li>Vercel</li></ul>
+            <a class="link" href="https://parkshare-ai.vercel.app" target="_blank" rel="noopener">Live demo ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-head">
+        <p class="eyebrow">Skills</p>
+        <h2>What I work with</h2>
+      </div>
+      <div class="panel skills">
+        <div class="skill-row">
+          <p class="label">Programming</p>
+          <ul class="chips"><li>Python</li><li>C++</li><li>SQL</li></ul>
+        </div>
+        <div class="skill-row">
+          <p class="label">Machine learning</p>
+          <ul class="chips"><li>scikit-learn</li><li>Linear Regression</li><li>PyTorch</li><li>CNNs</li><li>Transfer Learning</li><li>OpenCV</li><li>MediaPipe</li><li>Computer Vision</li><li>NLP</li></ul>
+        </div>
+        <div class="skill-row">
+          <p class="label">Data</p>
+          <ul class="chips"><li>NumPy</li><li>Pandas</li><li>Matplotlib</li><li>PySpark</li><li>Data Analysis</li></ul>
+        </div>
+        <div class="skill-row">
+          <p class="label">Generative AI</p>
+          <ul class="chips"><li>RAG</li><li>LLM APIs</li><li>LangChain</li><li>LangGraph</li><li>Groq</li><li>Tavily</li><li>Prompt Engineering</li><li>AI Agents</li></ul>
+        </div>
+        <div class="skill-row">
+          <p class="label">Backend &amp; tools</p>
+          <ul class="chips"><li>FastAPI</li><li>Flask</li><li>Streamlit</li><li>SQLite</li><li>Docker</li><li>Git</li><li>GitHub</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="research">
+      <div class="section-head">
+        <p class="eyebrow">Research and experience</p>
+        <h2>Papers and simulations</h2>
+      </div>
+      <div class="two-col">
+        <article class="panel">
+          <p class="label">Research · Co-author</p>
+          <h3>AI Agent Honeypot That Learns from Attackers' Behaviour</h3>
+          <p class="status"><span class="pill">Submitted</span></p>
+          <p>Proposes a closed-loop adaptive honeypot that maps attacker sessions to MITRE ATT&amp;CK stages, computes an explainable risk score and triggers safe automated responses. An early prototype dashboard was demonstrated on simulated traffic.</p>
+        </article>
+        <article class="panel">
+          <p class="label">Experience · Virtual program</p>
+          <h3>GenAI Powered Data Analytics Job Simulation</h3>
+          <p class="muted">Tata, via Forage</p>
+          <p>Worked through real-world data analytics tasks using Generative AI tools. Applied GenAI-assisted prompting to explore datasets, analyze data and summarize findings in a clear, structured format.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="credentials">
+      <div class="section-head">
+        <p class="eyebrow">Credentials</p>
+        <h2>Certifications and languages</h2>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <p class="label">Certifications</p>
+          <ul class="plain">
+            <li>Claude Platform 101 <span class="muted">Anthropic</span></li>
+            <li>GitHub Copilot Prompt Engineering</li>
+            <li>Python Programming <span class="muted">CodeChef</span></li>
+            <li>Operating Systems <span class="muted">CodeChef</span></li>
+            <li>C Programming <span class="muted">CodeChef</span></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <p class="label">Languages</p>
+          <ul class="chips"><li>English</li><li>Kannada</li><li>Hindi</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="panel tilt contact" data-tilt>
+        <p class="eyebrow">Contact</p>
+        <h2>Looking for an AI/ML internship</h2>
+        <p class="prose">I want to contribute to industry-oriented projects while strengthening my model development, evaluation and deployment skills. If you're building something with ML, I'd like to hear about it.</p>
+        <div class="mail">
+          <span class="address" id="email-text">manyashree553@gmail.com</span>
+          <button class="btn" type="button" id="copy-email" data-copy="manyashree553@gmail.com">Copy email</button>
+          <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+        </div>
+        <div class="cta">
+          <a class="btn primary" href="mailto:manyashree553@gmail.com">Email me</a>
+          <a class="btn" href="https://github.com/manya-pri" target="_blank" rel="noopener">GitHub ↗</a>
+          <!-- Add your LinkedIn profile link here as another .btn if you want it shown. -->
+        </div>
+      </div>
+    </section>
+
+    <footer class="foot-bar">
+      <p>Manyashree M. K. · Bengaluru, Karnataka</p>
+      <p>Built with Three.js, plain HTML and CSS</p>
+    </footer>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
